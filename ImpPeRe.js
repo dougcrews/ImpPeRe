@@ -33,16 +33,13 @@ const htmlDifficultyDie = '<img alt="Difficulty" style="display: inline; vertica
 const htmlChallengeDie = '<img alt="Challenge" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_challenge.png"/>';
 
 const htmlForceDie = '<img alt="Force" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_force.png"/>';
-const htmlForceLight = '<img alt="Force" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_force_light.png"/>';
-const htmlForceDark = '<img alt="Force" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_force_dark.png"/>';
+const htmlForceLight = '<img alt="ForceLight" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_force_light.png"/>';
+const htmlForceDark = '<img alt="ForceDark" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_force_dark.png"/>';
 
-const htmlUpgradeDifficultyDie1x = '<span class="font-normal starwars-dice-text challenge">1x</span>';
-const htmlUpgradeDiff1x = '(' + htmlDifficultyDie + htmlRightArrow + htmlChallengeDie + ')';
-const htmlDowngradeDifficultyDie1x = '<span class="font-normal starwars-dice-text difficulty">1x</span>';
-const htmlDowngradeDiff1x = '(' + htmlChallengeDie + htmlRightArrow + htmlDifficultyDie + ')';
-const htmlUpgradeAbilityDie1x = '<span class="font-normal starwars-dice-text proficiency">1x</span>';
-const htmlUpgradeAbility1x = '(' + htmlAbilityDie + htmlRightArrow + htmlProficiencyDie + ')';
-const htmlDowngradeAbility1x = '(' + htmlProficiencyDie + htmlRightArrow + htmlAbilityDie + ')';
+const htmlUpgradeDiff1x = '<img alt="UpgradeDifficulty" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_upgrade_difficulty.png"/>';
+const htmlDowngradeDiff1x = '<img alt="DowngradeDifficulty" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_downgrade_difficulty.png"/>';
+const htmlUpgradeAbility1x = '<img alt="UpgradeAbility" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_upgrade_ability.png"/>';
+const htmlDowngradeAbility1x = '<img alt="DowngradeAbility" style="display: inline; vertical-align: text-top; max-width: 20px;" src="assets/images/swrpg_dice_downgrade_ability.png"/>';
 
 const htmlMildlyAddictive = 'mildly addictive: Resilience Easy or +1 Obligation [addiction]';
 const htmlHighlyAddictive = 'highly addictive: Resilience Avg or +1 Obligation [addiction]';
@@ -933,7 +930,7 @@ function getRepairsEstimate()
 {
 	if (!(currentLoc && currentLoc.Starport))
 	{
-		console.err("No currentLoc in getRepairsEstimate()");
+		console.error("No currentLoc in getRepairsEstimate()");
 		return;
 	}
 
